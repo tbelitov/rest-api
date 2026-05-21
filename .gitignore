@@ -1,0 +1,18 @@
+# Database
+database.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Virtual environment
+venv/
+
+# Distribution
+.dist/
+
+# IDE
+.vscode/
+.idea/
